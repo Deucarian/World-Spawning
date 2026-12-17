@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.world-spawning",
-  "displayName": "Deucarian World Spawning",
+  "displayName": "KernKit World Spawning",
   "samplePolicy": "playable-scene",
   "ownedCapabilities": [],
   "runtimeAssemblies": [
