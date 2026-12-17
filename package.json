@@ -1,7 +1,7 @@
 {
   "name": "com.deucarian.world-spawning",
   "version": "0.3.0",
-  "displayName": "Deucarian World Spawning",
+  "displayName": "KernKit World Spawning",
   "description": "Generic Unity GameObject spawning for world spawn requests, prefab providers, pose resolvers, pooling, lifecycle, and diagnostics snapshots.",
   "unity": "6000.3",
   "author": {
